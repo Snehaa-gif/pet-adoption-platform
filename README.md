@@ -2,8 +2,8 @@
 
 A full-stack (MERN) platform where shelters and foster parents list pets for adoption, and adopters search, apply, message shelters, book visits and leave reviews.
 
-- **Live site:** FRONTEND_URL_PLACEHOLDER
-- **API:** BACKEND_URL_PLACEHOLDER (the free server sleeps when idle, so the first request can take up to a minute)
+- **Live site:** https://willowy-conkies-4a7ff4.netlify.app
+- **API:** https://pawhaven-api-h2mi.onrender.com (the free server sleeps when idle, so the first request can take up to a minute)
 
 **Demo accounts** (password for all: `Demo@1234`): `adopter@example.com`, `shelter@example.com`, `shelter2@example.com`, `foster@example.com`. The login page has one-click buttons for them.
 
